@@ -56,7 +56,15 @@ The system is divided into two main parts:
 **Message Payload Example:**
 ```json
 {
-  "device_id": "esp32_01",
-  "levels": [50, 100, 20, 31],
-  "timestamp": "2025-10-26T18:00:00Z"
+  "buffer": [
+    {
+      "water_level": 56
+    },
+    {
+      "water_level": 89
+    }
+  ]
 }
+```
+
+* Timestamps are calculated in the backend, considering the last received message as now.

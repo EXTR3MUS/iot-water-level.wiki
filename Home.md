@@ -11,7 +11,8 @@ This system aims to help utilities and users track reservoir levels in real time
 
 ## ⚙️ System Architecture
 
-![System Architecture](REPLACE_WITH_IMAGE_LINK)
+<img width="933" height="558" alt="image" src="https://github.com/user-attachments/assets/26c3f2ba-bbe7-48d5-9347-03b36c15e76a" />
+
 
 ### Overview
 

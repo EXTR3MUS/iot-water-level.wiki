@@ -30,9 +30,9 @@ Estes testes garantem a correta **medição, armazenamento e transmissão bruta 
 | ID | Requisito (RF) | Componente/Foco | Descrição do Teste | Resultado Esperado |
 |:---|:---|:---|:---|:---|
 | **TF-08** | RF-09 | Frontend / Gráfico | **Verificar Plotagem da Série Temporal:** Preencher o banco de dados com dados suficientes e acessar o **Dashboard (Vue.js)**. | O Frontend deve puxar os dados via API REST e exibir um **gráfico de linhas** mostrando a série temporal (horário x nível de água em porcentagem) das **últimas 100 medições**. |
-| **TF-09** | RF-05 | Frontend / Lógica | **Simular Nível "Normal" (40%):** Inserir um registro com $40\%$ no banco de dados e verificar como o Frontend o apresenta. | O Frontend deve exibir o nível de $40\%$ com o *Status* **"Normal"** (pois $35\% \le 40\% \le 80\%$ ). |
-| **TF-10** | RF-06 | Frontend / Lógica | **Simular Alarme "Alerta" (25%):** Inserir um registro com $25\%$ no banco de dados. | O Frontend deve exibir o nível de $25\%$ com o *Status* de **"Alerta"** (pois $20\% \le 25\% < 35\%$ ). |
-| **TF-11** | RF-07 | Frontend / Lógica | **Simular Alarme "Crítico" (10%):** Inserir um registro com $10\%$ no banco de dados. | O Frontend deve exibir o nível de $10\%$ com o *Status* **"Nível crítico: risco de falta de água"** (pois $10\% < 20\%$ ). |
+| **TF-09** | RF-05 | Frontend / Lógica | **Simular Nível "Normal" (40%):** Inserir um registro com $40\%$ no banco de dados e verificar como o Frontend o apresenta. | O Frontend deve exibir o nível de $40\%$ com o *Status* **"Normal"**. |
+| **TF-10** | RF-06 | Frontend / Lógica | **Simular Alarme "Alerta" (25%):** Inserir um registro com $25\%$ no banco de dados. | O Frontend deve exibir o nível de $25\%$ com o *Status* de **"Alerta"**. |
+| **TF-11** | RF-07 | Frontend / Lógica | **Simular Alarme "Crítico" (10%):** Inserir um registro com $10\%$ no banco de dados. | O Frontend deve exibir o nível de $10\%$ com o *Status* **"Nível crítico: risco de falta de água"**. |
 
 ---
 

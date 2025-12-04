@@ -1,0 +1,16 @@
+## 📋 Backlog de Desenvolvimento do Projeto
+
+| ID | Tipo | Prioridade | Descrição do Item (Formato Épico/Funcionalidade) | Dependências | Status (Com base nos Commits) |
+|:---|:---|:---|:---|:---|:---|
+| **PBI-001** | **Setup** | Alta | **Estrutura Base do Projeto:** Organizar a estrutura de pastas e arquivos dos projetos (Frontend, Backends, Docs, Configs) e realizar o *commit* inicial. | Nenhuma | **Concluído** |
+| **PBI-002** | **Setup** | Alta | **Configuração Inicial do Broker MQTT (Mosquitto):** Adicionar e configurar os arquivos básicos do Mosquitto e garantir que o *broker* possa ser iniciado via Docker. | PBI-001 | **Concluído** |
+| **PBI-003** | **Infra** | Alta | **Setup Básico Frontend e Backend:** Criar os projetos iniciais do Frontend (Vue.js) e do Backend (FastAPI + Cliente MQTT), com a comunicação inicial entre eles definida. | PBI-002 | **Concluído** |
+| **PBI-004** | **Backend** | Alta | **Serviço de Persistência (Backend 1):** Implementar o microserviço que atua como cliente MQTT, escutando o tópico de medições, e persistindo os dados recebidos em um banco **SQLite**. | PBI-003 | **Concluído** |
+| **PBI-005** | **Infra** | Média | **Dockerização Completa:** Finalizar a configuração do Docker Compose para rodar todos os serviços: Frontend, Backend 1, Backend 2 e Mosquitto. Garantir que as comunicações via rede Docker funcionem. | PBI-004 | **Concluído** |
+| **PBI-006** | **Backend** | Alta | **Serviço API REST (Backend 2):** Implementar o microserviço usando FastAPI que expõe um *endpoint* REST para o Frontend, consultando os dados do **SQLite** (ex: últimas 100 medições). | PBI-004 | **Concluído** |
+| **PBI-007** | **Frontend** | Alta | **Exibição Gráfica de Dados:** Implementar a lógica no Frontend (Vue.js) para buscar dados do **Backend 2** via API REST e plotar a série temporal das medições em um gráfico de linhas. | PBI-005, PBI-006 | **Concluído** |
+| **PBI-008** | **Testes** | Média | **Serviço de Simulação do Embarcado:** Criar um serviço autônomo (*simulator service*) que simule o ESP32, publicando mensagens de nível de água válidas (em lote/5 em 5 minutos) no tópico MQTT. | PBI-005 | **Concluído** |
+| **PBI-009** | **Frontend** | Alta | **Lógica Visual de Alerta (Nível de Alerta):** Implementar no Frontend a lógica para alterar o plano de fundo do painel para **amarelo** quando o nível do reservatório estiver entre $20\%$ e $35\%$ ("Alerta"). | PBI-007 | **Concluído** |
+| **PBI-010** | **Alerta** | Alta | **Lógica Crítica e Alerta Visual/Sonoro:** Implementar a lógica para alterar o plano de fundo do painel para **vermelho** e ativar a reprodução do alerta sonoro quando o nível estiver abaixo de $20\%$ ("Crítico"). | PBI-009, PBI-011 | **Concluído** |
+| **PBI-011** | **Alerta** | Baixa | **Criação do Alerta Sonoro:** Desenvolver um *script* para gerar o arquivo de áudio (formato `.wave`) que será usado pelo Frontend para o alerta sonoro de Nível Crítico. | Nenhuma | **Concluído** |
+| **PBI-012** | **Documentação** | Baixa | **Documentação Inicial do Projeto:** Criar a documentação (README, Wiki) com a visão geral do sistema, arquitetura e instruções de *setup*. | PBI-005 | **A Fazer** |

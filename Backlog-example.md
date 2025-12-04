@@ -1,6 +1,6 @@
 ## 📋 Backlog de Desenvolvimento do Projeto
 
-| ID | Tipo | Prioridade | Descrição do Item (Formato Épico/Funcionalidade) | Dependências | Status (Com base nos Commits) |
+| ID | Tipo | Prioridade | Descrição do Item | Dependências | Status |
 |:---|:---|:---|:---|:---|:---|
 | **PBI-001** | **Setup** | Alta | **Estrutura Base do Projeto:** Organizar a estrutura de pastas e arquivos dos projetos (Frontend, Backends, Docs, Configs) e realizar o *commit* inicial. | Nenhuma | **Concluído** |
 | **PBI-002** | **Setup** | Alta | **Configuração Inicial do Broker MQTT (Mosquitto):** Adicionar e configurar os arquivos básicos do Mosquitto e garantir que o *broker* possa ser iniciado via Docker. | PBI-001 | **Concluído** |
